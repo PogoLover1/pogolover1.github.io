@@ -21,6 +21,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="google-site-verification" content="sx87HqrmUr5YP-gFgQTTJzJWoUOa8E749oaQEESyTKs" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","url":"https://pogolover1.github.io/","name":"Cloud Arcade - Play Games Online","primaryImageOfPage":"https://pogolover1.github.io/icon-512.png"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Cloud Arcade","url":"https://pogolover1.github.io/","description":"A growing collection of games by PogoLover1."}</script>
 <style>
 :root{--bg:#0b0b0f;--card:#17171d;--line:#26262f;--text:#f4f4f6;--mute:#9a9aa6}
@@ -107,7 +108,7 @@ nav button.on{color:#fff}
 <div class="flogo">Cloud Arcade</div>
 <p>Games made by PogoLover1. New games are added all the time.</p>
 <div class="links"><a href="./">Home</a><a href="#games">Games</a></div>
-<div class="copy">&copy; 2026 Cloud Arcade</div>
+<div class="copy">&copy; <span id="yr">2027</span> Cloud Arcade</div>
 </footer>
 <nav><div>
 <button id="nh" class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M3.5 11 12 4l8.5 7M6 9.5V20h12V9.5M10 20v-6h4v6"/></svg>Home</button>
@@ -116,7 +117,10 @@ nav button.on{color:#fff}
 </div></nav>
 <script>
 (function(){
-var GAMES=[{name:'Snip to Fit',url:'Snip-to-fit/',img:'Snip-to-fit/icon-512.png',banner:'Snip-to-fit/logo-banner.jpg',tag:'New',meta:'Endless levels',featured:true},{name:'Neon Drift 2099',url:'neon-drift-2099/',img:'neon-drift-2099/icon-512.png',banner:'neon-drift-2099/banner.png',tag:'New',meta:'Endless traffic racing',featured:true}];
+var GAMES=[
+{name:'Snip to Fit',url:'Snip-to-fit/',img:'Snip-to-fit/icon-512.png',banner:'Snip-to-fit/logo-banner.jpg',tag:'New',meta:'Endless levels',featured:true},
+{name:'Neon Drift 2099',url:'neon-drift-2099/',img:'neon-drift-2099/icon-512.png',banner:'neon-drift-2099/banner.png',tag:'New',meta:'Endless traffic racing',featured:true}
+];
 var grid=document.getElementById('grid'),sgrid=document.getElementById('sgrid'),slider=document.getElementById('slider'),dots=document.getElementById('dots'),cnt=document.getElementById('cnt'),empty=document.getElementById('empty'),q=document.getElementById('q'),sp=document.getElementById('sp');
 var soon='<div><div class="soon"><div><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M18 46h30a10 10 0 0 0 1.5-19.9A14 14 0 0 0 22 22.5 12 12 0 0 0 18 46z"/></svg>More games<br>coming soon</div></div></div>';
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
@@ -160,6 +164,7 @@ document.getElementById('ng').onclick=function(){setNav('ng');closeSearch();docu
 document.getElementById('ns').onclick=function(){setNav('ns');sp.hidden=false;renderSearch();q.focus();};
 q.addEventListener('input',renderSearch);
 renderHome();
+document.getElementById('yr').textContent=new Date().getFullYear();
 })();
 </script>
 </body>
